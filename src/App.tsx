@@ -21,7 +21,9 @@ const [searchQuery, setSearchQuery] = useState('');
     const saved = localStorage.getItem('shop_products');
     return saved ? JSON.parse(saved) : [
       { id: 1, name: 'iPhone 15', price: 900, image: '📱', category: 'smartphones' },
-      { id: 2, name: 'MacBook Air', price: 1200, image: '💻', category: 'laptops' }
+      { id: 2, name: 'MacBook Air', price: 1200, image: '💻', category: 'laptops' },
+      { id: 3, name: 'AirPods Pro', price: 250, image: '🎧', category: 'accessories' }
+
     ];
   });
 
