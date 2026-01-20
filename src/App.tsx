@@ -18,7 +18,7 @@ const [searchQuery, setSearchQuery] = useState('');
 
   // 1. Состояние товаров
   const [products, setProducts] = useState<Product[]>(() => {
-    const saved = localStorage.getItem('shop_products');
+    const saved = null;
     return saved ? JSON.parse(saved) : [
       { id: 1, name: 'iPhone 15', price: 900, image: '📱', category: 'smartphones' },
       { id: 2, name: 'MacBook Air', price: 1200, image: '💻', category: 'laptops' },
